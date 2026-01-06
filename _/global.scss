@@ -1,0 +1,26 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.instructions {
+  border: 1px solid gray;
+  font-weight: bold;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  margin-bottom: 10px;
+  width: 500px;
+
+  div {
+    width: 33.333333%;
+  }
+
+  span {
+    width: 100px;
+  }
+}
